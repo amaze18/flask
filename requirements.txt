@@ -22,12 +22,12 @@ numpy
 html-parser
 regex
 tiktoken
-openai[embeddings]
+openai[embeddings]>=2.33.0
 langchain
 sentence_transformers
 tiktoken
 pdfminer.six
-openai>=1.2.0
+openai>=2.33.0>=1.2.0
 faiss-cpu
 unstructured
 htbuilder
