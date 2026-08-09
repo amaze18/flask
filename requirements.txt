@@ -1,6 +1,6 @@
 python>=3.9
 flask>=2.0.0
-gunicorn>=20.1.0
+gunicorn>=25.3.0
 altair
 pandas
 hugchat>=0.0.8
